@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notes App</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="card">
+      <div class="topline">Mini Project</div>
+      <h1>Notes App</h1>
+      <p class="subtitle">Create, save, and delete quick notes in your browser.</p>
+      
+      <form id="noteForm" class="grid">
+        <input id="noteTitle" class="input" placeholder="Note title" required>
+        <textarea id="noteText" placeholder="Write your note..." required></textarea>
+        <button class="btn" type="submit">Save Note</button>
+      </form>
+      <div id="notes" class="notes"></div>
+
+    </section>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
